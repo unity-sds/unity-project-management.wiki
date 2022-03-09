@@ -2,23 +2,24 @@
 
 ## Development Responsibilities
 
-* Code is in a github release
-  * Changelog included
+* Code is in a [github release](https://docs.github.com/en/repositories/releasing-projects-on-github)
+  * CHANGELOG included
   * Release description is accurate and up to date
+  * License File included in repository
 * Artifacts (binary code executables and/or Docker images) are available
   * Available from Release Page
 * All automated tests are passing
   * Unit Test Code Coverage is at 80%
-* Manual tests are described in each repository
+* Manual development tests are described in each repository (test/MANUAL-TESTS.md)
 * Documentation is deployed and accessible
   * Up-to-date with release
-* Github Issues are updated and in resolved (or closed) state.	
+* Github Issues are updated and in resolved (or closed) state.	Issues are included in Release notes.
 
 ## System Engineering Responsibilities
 
-Delivery Documentation is available.
-Verification Summary is available.	TestRail URL:
-Validation Summary is available.	UAT Feedback Form:
-Draft Release Notification is available.	Wiki:
-Review Materials are archived.	Wiki/Docushare:
-
+* Delivery Documentation is available for each release.
+* Verification and Validation (V&V) Test plan has been created and executed for each release
+* V&V Summary is available 
+* Release Notification is available
+* Review Materials are archived
+* Release Demo has been Scheduled
