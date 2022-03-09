@@ -1,5 +1,3 @@
-Welcome to the unity-project-management wiki!
-
 ## System Releases
 
 A System releases is a snapshot of the deployed system, that is, it is a snapshot of the [system context](https://unity-sds.github.io/unity-architecture/#/HOME) of the [C4 architecture model](https://c4model.com/). A system release is comprised of A) the set of code released to production, B) the verification and validation that has been done at the system level, and C) the documentation and guides for using the software or platform.
