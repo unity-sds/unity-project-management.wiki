@@ -16,7 +16,7 @@ Initially, system releases will be manually curated efforts every few months. Th
 
 ## Component Releases
 
-Each component of Unity has its own set of releases. Releases can be viewed from each of the repositories within this organization. The component release happens at the 
+Each component of Unity has its own set of releases. Releases can be viewed from each of the repositories within this organization. The component release happens at the [container](https://c4model.com/#ContainerDiagram) (no, not Docker container) level of the C4 architecture model.
 
 ## Documentation
 
