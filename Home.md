@@ -2,12 +2,15 @@ Welcome to the unity-project-management wiki!
 
 ## System Releases
 
-System releases are snapshots of the deployed system, that is, they map to the [system context](https://unity-sds.github.io/unity-architecture/#/HOME) of the [C4 architecture model](https://c4model.com/). A system release is comprised of A) the set of components released to production, B) the overview of verification and Validation that has been done at the system level, and C) the documentation and guides for using the software or platform.
+A System releases is a snapshot of the deployed system, that is, it is a snapshot of the [system context](https://unity-sds.github.io/unity-architecture/#/HOME) of the [C4 architecture model](https://c4model.com/). A system release is comprised of A) the set of code released to production, B) the verification and validation that has been done at the system level, and C) the documentation and guides for using the software or platform.
 
-|Version |  Release      | Description |
-| ----------- | ----------- | ----------- |
-| Unity .1 R1| Unity .1 Prototype Release 1 | Release 1 of the Unity Prototype       |
-| Unity .1 R2 |Unity .1 Prototype Release 1 | Release 2 of the Unity Prototype       |
+Initially, system releases will be manually curated efforts every few months. The long term goal will be to automate 'system releases' and have them be a by-product of the code release and promotion to test and production envrironments.
+
+| Version |  Release | Date | Description |
+| ------- | -------- | ---- | ----------- |
+| Unity .1 R1 | Unity .1 Prototype Release 1 | 04/15/2022 | Release 1 of the Unity Prototype...       |
+| Unity .1 R2 | Unity .1 Prototype Release 2 | 07/15/2022 | Release 2 of the Unity Prototype...       |
+| Unity .1 R3 | Unity .1 Prototype Release 3 | 09/15/2022 | Release 3 of the Unity Prototype...       |
 
 [Release Process](Release-Process)
 
