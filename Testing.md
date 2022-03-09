@@ -9,10 +9,3 @@ Software development requires different levels of testing at each individual lev
 | Test | Environment for mature components and formal testing of the entire system. | Integration tests | No |
 | Production | Production environment for the Unity platform | System Release Testing | Yes |
 
-```mermaid
-  graph TD;
-      A-->B;
-      A-->C;
-      B-->D;
-      C-->D;
-```
