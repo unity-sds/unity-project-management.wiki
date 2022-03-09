@@ -1,6 +1,10 @@
 Welcome to the unity-project-management wiki!
 
-## Releases
+## System Releases
+
+Each component of Unity has its own set of releases. Releases can be viewed from each of the repositories within this organization.
+
+System releases are snapshots of the deployed system. They contain a set list of the released components that have passed system level testing (e.g. testing the interfaces). 
 
 |Version |  Release      | Description |
 | ----------- | ----------- | ----------- |
