@@ -1,5 +1,5 @@
 
-## Development Responsibilities
+## Code Release
 
 * Code is in a [github release](https://docs.github.com/en/repositories/releasing-projects-on-github)
   * CHANGELOG included
@@ -15,7 +15,7 @@
   * Up-to-date with release
 * Github Issues are updated and in resolved (or closed) state.	Issues are included in Release notes.
 
-## System Engineering Responsibilities
+## System Release
 
 * Delivery Documentation is available for each release.
 * Verification and Validation (V&V) Test plan has been created and executed for each release
