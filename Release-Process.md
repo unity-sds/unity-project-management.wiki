@@ -8,6 +8,7 @@
   * License File included in repository
 * Artifacts (binary code executables and/or Docker images) are available
   * Available from Release Page
+* Software has been deployed and tested in **Test environment**
 * All automated tests are passing
   * Unit Test Code Coverage is at 80%
 * Manual development tests are described in each repository (test/MANUAL-TESTS.md)
