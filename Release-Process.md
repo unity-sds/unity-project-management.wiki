@@ -18,9 +18,12 @@
 
 ## System Release
 
-* Delivery Documentation is available for each release.
+* Delivery Documentation is available for each code release.
+* Code releases have been deployed to the TEST environment
 * Verification and Validation (V&V) Test plan has been created and executed for each release
-* V&V Summary is available 
-* Release Notification is available
-* Review Materials are archived
-* Release Demo has been Scheduled
+* V&V Summary is available
+* Manual development tests are explicitly marked in the testplan
+* For each manual test, an issue has been created to automate said test. 
+* Release Announcement is available
+* Review Materials are archived where applicable
+* Release Demo(s) has been Scheduled
