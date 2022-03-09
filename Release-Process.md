@@ -1,3 +1,6 @@
+## Overview
+
+![Release Process](https://user-images.githubusercontent.com/59702631/157528324-35df60f5-2bf1-444e-9612-46a844b578ea.png)
 
 ## Code Release
 
