@@ -1,6 +1,5 @@
-# Release Process
 
-## Code Responsibilities
+## Development Responsibilities
 
 * Code is in a [github release](https://docs.github.com/en/repositories/releasing-projects-on-github)
   * CHANGELOG included
