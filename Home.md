@@ -12,9 +12,9 @@ Initially, system releases will be manually curated efforts every few months. Th
 
 [Release Process](Release-Process)
 
-## Component Releases
+## Code Releases
 
-Each component of Unity has its own set of releases. Releases can be viewed from each of the repositories within this organization. The component release happens at the [container](https://c4model.com/#ContainerDiagram) (no, not Docker container) level of the C4 architecture model.
+Each component of Unity (for example, the algorithm catalog) has its own set of releases. Releases can be viewed from each of the repositories within this organization. The component release happens at the [container](https://c4model.com/#ContainerDiagram) (no, not Docker container) level of the C4 architecture model. The development team is responsible for the code, unit testing, integration testing, and documentation of their component.
 
 ## Documentation
 
