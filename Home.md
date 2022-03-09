@@ -2,9 +2,7 @@ Welcome to the unity-project-management wiki!
 
 ## System Releases
 
-Each component of Unity has its own set of releases. Releases can be viewed from each of the repositories within this organization.
-
-System releases are snapshots of the deployed system. They contain a set list of the released components that have passed system level testing (e.g. testing the interfaces). 
+System releases are snapshots of the deployed system, that is, they map to the [system context](https://unity-sds.github.io/unity-architecture/#/HOME) of the [C4 architecture model](https://c4model.com/). A system release is comprised of A) the set of components released to production, B) the overview of verification and Validation that has been done at the system level, and C) the documentation and guides for using the software or platform.
 
 |Version |  Release      | Description |
 | ----------- | ----------- | ----------- |
@@ -12,6 +10,10 @@ System releases are snapshots of the deployed system. They contain a set list of
 | Unity .1 R2 |Unity .1 Prototype Release 1 | Release 2 of the Unity Prototype       |
 
 [Release Process](Release-Process)
+
+## Component Releases
+
+Each component of Unity has its own set of releases. Releases can be viewed from each of the repositories within this organization. The component release happens at the 
 
 ## Documentation
 
