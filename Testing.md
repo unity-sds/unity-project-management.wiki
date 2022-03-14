@@ -18,10 +18,13 @@ Software development requires different levels of testing at each individual lev
 
 ## Test Plan and Procedures
 
-* PSE will own the test plan
-* Development Teams/Service areas own the test procedures/executions 
+* Service teams own all unit and 'integration' testing within their service area
+* unit and integration tests shall all be automated and run on checkin **and/or** deployment
+* PSE will own the test plan for the TEST environment
+* Development Teams/Service areas own the test procedures/executions for the TEST envrionment
+* Test plan will focus on system level testing exercising the standards based interfaces, not the underlying implementation, that is, it should test the WPS, not ‘HySDS’.
 
-These 2 items ensure that a certain level of validation is occuring at the system level while not blocking development teams. This work has to be ***synergistic***.
+These 2 items ensure that a certain level of validation is occurring at the system level while not blocking development teams. This work has to be ***synergistic***.
 
 The test plan will be derived from Epics and requirements, and will focus mainly on 'functional' requirements. 
 
