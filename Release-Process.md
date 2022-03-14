@@ -11,7 +11,7 @@
 * Publicized way of requesting issues - github, service desk, etc for your component
 * Artifacts (binary code executables and/or Docker images) are available
   * Available from Release Page
-* Software has been deployed, integrated, and tested in a development environment.
+* Software has been deployed, integrated, and [tested](https://github.com/unity-sds/unity-project-management/wiki/Testing) in a development environment.
 * All automated tests are passing
   * Unit Test Code Coverage is at 80%
 * Manual development tests are described in each repository (test/MANUAL-TESTS.md)
@@ -24,7 +24,7 @@
 
 * Delivery Documentation is available for each code release.
 * Code releases have been deployed to the TEST environment
-* Verification and Validation (V&V) Test plan has been created and executed for each release
+* System Level Verification and Validation (V&V) [Test plan](https://github.com/unity-sds/unity-project-management/wiki/Testing) has been created and executed for each release
 * V&V Summary is available
 * Manual development tests are explicitly marked in the testplan
 * For each manual test, an issue has been created to automate said test. 
