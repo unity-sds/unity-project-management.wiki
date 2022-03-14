@@ -29,6 +29,9 @@ Architecture Diagrams, sequence diagrams, and more are available on our [archite
 
 **Test Plan**
 
+* System Test Plans are stored in JPLs Test Rails.
+* System Test Procedures are stored in JPLs Test Rails (soon to be its own repository for automated testing)
+
 **Configuration Management**
 
 **Inspiration**
