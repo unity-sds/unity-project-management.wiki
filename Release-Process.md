@@ -8,6 +8,7 @@
   * CHANGELOG included
   * Release description is accurate and up to date
   * License File included in repository
+* Publicized way of requesting issues - github, service desk, etc for your component
 * Artifacts (binary code executables and/or Docker images) are available
   * Available from Release Page
 * Software has been deployed, integrated, and tested in a development environment.
