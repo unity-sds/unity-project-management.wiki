@@ -16,3 +16,13 @@ Software development requires different levels of testing at each individual lev
 | Test |  PSE/I&T |  Environment for mature components and formal testing of the entire system before release to production | Integration tests | No |
 | Production | PSE | Production environment for the Unity platform | System Release Testing | Yes |
 
+## Test Plan and Procedures
+
+* PSE will own the test plan
+* Development Teams/Service areas own the test procedures/executions 
+
+These 2 items ensure that a certain level of validation is occuring at the system level while not blocking development teams. This work has to be ***synergistic***.
+
+The test plan will be derived from Epics and requirements, and will focus mainly on 'functional' requirements. 
+
+Test procedures should be automated wherever possible in order to minimize the time from release to tested to operational deployment. The goal should be to remove any person or role from those steps where possible.
