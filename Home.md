@@ -29,3 +29,7 @@ Architecture Diagrams, sequence diagrams, and more are available on our [archite
 
 
 **Configuration Management**
+
+**Inspiration**
+
+"[We've experienced] lots of red tape between teams - which made things difficult. I am proposing we should not do that."
