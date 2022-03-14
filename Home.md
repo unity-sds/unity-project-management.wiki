@@ -27,6 +27,7 @@ Architecture Diagrams, sequence diagrams, and more are available on our [archite
 
 **Issue Management**
 
+**Test Plan**
 
 **Configuration Management**
 
