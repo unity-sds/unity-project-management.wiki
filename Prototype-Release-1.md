@@ -30,3 +30,10 @@ This is the first release (R1) of the Unity prototype. The items in this release
 | U-SPS instantiation and execution (prototype) | U-SPS | Delays in MCP Availability |
 | Deployment prototype (includes basic U-SPS deployment) | U-CS | Coupled with above- Delays in MCP Availability |
 
+## System Release Test Plan
+
+System Test plan is in progress and can be viewed at XXX
+
+## System Test Summary
+
+## Release Artifacts
