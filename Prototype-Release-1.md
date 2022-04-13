@@ -2,6 +2,8 @@
 
 ## Release Description
 
+This is the first release (R1) of the Unity prototype. The items in this release are stand alone capabilities, and will be integrated in an end to end platform in Release 2 and 3 of the unity prototype. All High and Critical objectives were delivered completely or partially during this development timeframe, aside from 
+
 ## Capabilities by Service Area
 
 
@@ -19,3 +21,12 @@
 |Deployment Infrastructure |U-CS | Deployment of U-CS artifacts to AWS using github actions, github secrets, and terraform cloud |
 | Basic Cost Viewing |	U-CS | Basic (cloud native) cost monitoring in MCP and JPL AWS |
 | Cumulus Deployment |	U-DS | Cumulus deployment in JPL AWS (MCP Pending). Workflows instantiated and VPC/Internet gateway setup to access restricted GESDISC content. Data ingest mentioned above (January 2016) |
+
+## Deferred to R2 
+
+|Capability | Service Area | Deferral Reason |
+| --------- | ------------ | -------------   |
+| Infrastructure Deployment Software for MCP Deployment | U-ADS | Delays in MCP Availability |
+| U-SPS instantiation and execution (prototype) | U-SPS | Delays in MCP Availability |
+| Deployment prototype (includes basic U-SPS deployment) | U-CS | Coupled with above- Delays in MCP Availability |
+
