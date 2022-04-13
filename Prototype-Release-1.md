@@ -32,7 +32,7 @@ This is the first release (R1) of the Unity prototype. The items in this release
 
 ## System Release Test Plan
 
-System Test plan is in progress and can be viewed at XXX
+System Test plan is in progress and can be viewed at the [Unity System Test Repository](https://github.com/unity-sds/unity-system-test)
 
 ## System Test Summary
 
