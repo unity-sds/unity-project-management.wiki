@@ -6,7 +6,7 @@ Initially, system releases will be manually curated efforts every few months. Th
 
 | Version |  Release | Date | Description |
 | ------- | -------- | ---- | ----------- |
-| Unity .1 R1 | Unity .1 Prototype Release 1 | 04/15/2022 | Release 1 of the Unity Prototype...       |
+| Unity .1 R1 | Unity .1 Prototype Release 1 | 04/15/2022 | [](Prototype Release 1)...       |
 | Unity .1 R2 | Unity .1 Prototype Release 2 | 07/15/2022 | Release 2 of the Unity Prototype...       |
 | Unity .1 R3 | Unity .1 Prototype Release 3 | 09/15/2022 | Release 3 of the Unity Prototype...       |
 
