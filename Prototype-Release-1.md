@@ -20,7 +20,7 @@ This is the first release (R1) of the Unity prototype. The items in this release
 |Build Infrastructure | U-CS | Build using github actions of U-SPS and U-CS components. Artifact management in Google Cloud Repository |
 |Deployment Infrastructure |U-CS | Deployment of U-CS artifacts to AWS using github actions, github secrets, and terraform cloud |
 | Basic Cost Viewing |	U-CS | Basic (cloud native) cost monitoring in MCP and JPL AWS |
-| Cumulus Deployment |	U-DS | Cumulus deployment in JPL AWS (MCP Pending). Workflows instantiated and VPC/Internet gateway setup to access restricted GESDISC content. Data ingest mentioned above (January 2016) |
+| Cumulus Deployment |	U-DS | Cumulus deployment in JPL AWS **and MCP**. Workflows instantiated and VPC/Internet gateway setup to access restricted GESDISC content. Data ingest mentioned above (January 2016) |
 
 ## Deferred to R2 
 
