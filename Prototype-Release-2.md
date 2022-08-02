@@ -21,6 +21,7 @@ This is the Second release (R2) of the Unity prototype.
 | Authentication Mechanism | U-CS | API Gateway deployment and Cognito Authentication on endpoints|
 | Build Infrastructure | U-CS | EKS cluster provisioning capability delivered to MCP |
 | Sounder SIPS Tutorials | UI/UX | tutorials for SounderSIPS team to exercise R.2 release. |
+|Documentation | All | initial deployment of https://unity-sds.gitbook.io/docs/ |
 
 ## Deferred to R3 
 
