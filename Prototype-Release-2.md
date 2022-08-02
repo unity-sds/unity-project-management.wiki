@@ -30,7 +30,7 @@ This is the Second release (R2) of the Unity prototype.
 
 ## System Release Test Plan
 
-System Test plan is in progress and can be viewed at the [Unity System Test Repository](https://github.com/unity-sds/unity-system-test)
+System Test plan is in progress and can be viewed at the [Unity System Test Repository](https://github.com/unity-sds/unity-system-test/releases/tag/0.2.0)
 
 ## System Test Summary
 
