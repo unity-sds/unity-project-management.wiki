@@ -9,7 +9,7 @@ This is the Second release (R2) of the Unity prototype.
 
 |Capability | Service Area | Description |
 | --------- | ------------ | ---------   |
-|Algorithm Catalog | U-ADS | Ability to submit and view algorithms in a locally deployed Dockstore. |
+|Algorithm Catalog | U-ADS | Ability to submit and view algorithms in an MCP deployed Dockstore. |
 |Juyter Hub | U-ADS | Ability to run code from a hosted Jupyter Hub instance within MCP. |
 |Juyter Hub Cognito | Cognito Integration with Jupyter Hub |
 | Data Ingest | U-DS | Ingested L0 data for all of 2016 |
@@ -20,13 +20,16 @@ This is the Second release (R2) of the Unity prototype.
 | HySDS as a managed Service - Kubernetes Deployment |U-SPS | Deployed ADES to MCP TEst environment|
 | Authentication Mechanism | U-CS | API Gateway deployment and Cognito Authentication on endpoints|
 | Build Infrastructure | U-CS | EKS cluster provisioning capability delivered to MCP |
+| Sounder SIPS Tutorials | UI/UX | tutorials for SounderSIPS team to exercise R.2 release. |
 
 ## Deferred to R3 
 
 |Capability | Service Area | Deferral Reason |
 | --------- | ------------ | -------------   |
 | U-SPS instantiation and execution (prototype) | U-SPS | Issues getting CWL working in ADES |
-| U-SPS WPS-T full implementation | 
+| U-SPS WPS-T full implementation | U-SPS | |
+| CI/CD system for built applications | U-ADS | Complexity in Jupyter hub deployment to MCP environment, focus on dockstore and Jupyter|
+
 
 ## System Release Test Plan
 
