@@ -11,7 +11,7 @@ This is the Second release (R2) of the Unity prototype.
 | --------- | ------------ | ---------   |
 |Algorithm Catalog | U-ADS | Ability to submit and view algorithms in an MCP deployed Dockstore. |
 |Juyter Hub | U-ADS | Ability to run code from a hosted Jupyter Hub instance within MCP. |
-|Juyter Hub Cognito | Cognito Integration with Jupyter Hub |
+|Juyter Hub Cognito | U-CS| Cognito Integration with Jupyter Hub |
 | Data Ingest | U-DS | Ingested L0 data for all of 2016 |
 | DAPA Endpoints | U-DS | DAPA Endpoint for listing collections and granules with time filters |
 | DAPA Endpoint Cognito | U-DS | DAPA Endpoint requires cognito authentication |
