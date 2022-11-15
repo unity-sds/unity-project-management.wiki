@@ -9,6 +9,8 @@ This is the Third release (R3) of the Unity prototype.
 
 |Capability | Service Area | Description |
 | --------- | ------------ | ---------   |
+| Analytics Service | U-AS | BCDP Demonstration in MCP |
+| Analytics Service | U-AS | SDAP Deployment to MCP |
 | Algorithm Catalog | U-ADS | Ability to submit and view algorithms in an MCP deployed Dockstore. |
 | Algorithm Catalog | U-ADS | Dockstore Deployment and Infrastructure as Code (IAC) |
 | Juypter Hub | U-ADS | Ability to access data in S3 |
