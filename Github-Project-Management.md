@@ -16,3 +16,14 @@ The narratives board holds all of the narratives for each service area. A narrat
 * Features Created - yes/no. Only mark yes if the underlying service area features have been created.
 
 ## Service Area Boards
+
+Each service area has 2 required views. More views can be added by the projects as they see fit.
+
+* Features - the features this service area is implementing
+* Features Work Breakdown - The Feature + work ticket required to implement the feature.
+
+### Features View
+
+
+### Features Work Breakdown
+
