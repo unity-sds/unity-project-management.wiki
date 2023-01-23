@@ -24,6 +24,16 @@ Each service area has 2 required views. More views can be added by the projects 
 
 ### Features View
 
+The features view lists all features that the service area is to implement. These are all "epics" and as such, must exist as real issues and have the 'Epic' label added to them. Each feature needs a "release", this is the program increment in which it will be implemented and delivered to the operational system. For example, a feature with release in 23.2 will be released in the 2nd increment of 2023 (April - June timeframe). Each Feature needs to have a text based epic identifier which will be used to group work needed to be completed to complete an epic.
+
+**Features Fields**
+* Title - the feature description as a user story
+* Narrative - the narrative to which this feature belongs
+* Release - the release in which this feature is planned to be delivered
+* EPIC ID - the text short name for this feature. Work tickets will use this in order to group the feature with the work required to do them.
+
+
+ 
 
 ### Features Work Breakdown
 
