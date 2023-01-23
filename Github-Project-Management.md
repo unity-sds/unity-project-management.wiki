@@ -33,7 +33,6 @@ The features view lists all features that the service area is to implement. Thes
 * EPIC ID - the text short name for this feature. Work tickets will use this in order to group the feature with the work required to do them.
 
 
- 
-
 ### Features Work Breakdown
+The purpose of the Features Work Breakdown view is to group the individual efforts required to deliver a functionality. For example, a feature might be "implement a shopping cart". this would consist of individual tickets for things like `viewing the cart`, `purchasing the cart`, `adding items to a cart`, `removing items from the cart`, and so on.
 
