@@ -28,11 +28,18 @@ The features view lists all features that the service area is to implement. Thes
 
 **Features Fields**
 * Title - the feature description as a user story
-* Narrative - the narrative to which this feature belongs
+* Narrative - the narrative ID to which this feature belongs
 * Release - the release in which this feature is planned to be delivered
 * EPIC ID - the text short name for this feature. Work tickets will use this in order to group the feature with the work required to do them.
 
 
 ### Features Work Breakdown
 The purpose of the Features Work Breakdown view is to group the individual efforts required to deliver a functionality. For example, a feature might be "implement a shopping cart". this would consist of individual tickets for things like `viewing the cart`, `purchasing the cart`, `adding items to a cart`, `removing items from the cart`, and so on.
+
+The way this grouping is done is by assigning a feature an `EPIC ID` and then using that same `EPIC ID` in each work ticket. this allows us to see work required to complete a feature.
+
+**Features Work Breakdown Fields**
+-  Title - the title of the feature or work item, usually written as a user story.
+-  EPIC ID - the text short name for this feature. Work tickets will use this in order to group the feature with the work required to do them.
+-  Narrative - the narrative ID to which this feature belongs
 
