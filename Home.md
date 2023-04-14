@@ -9,7 +9,7 @@ Initially, system releases will be manually curated efforts every few months. Th
 | Unity .1 R1 | Unity .1 Prototype Release 1 | 04/15/2022 | [Unity Prototype R1](Prototype-Release-1)... |
 | Unity .1 R2 | Unity .1 Prototype Release 2 | 07/15/2022 | [Unity Prototype R2](Prototype-Release-2)... |
 | Unity .1 R3 | Unity .1 Prototype Release 3 | 09/15/2022 | [Unity Prototype R3](Prototype-Release-3)... |
-| Unity 23.1 | Unity 23.1 Prototype Release | 04/07/2023 | TBD       |
+| Unity 23.1 | Unity 23.1 Prototype Release | 04/07/2023 | [Unity 23.1 Release](23.1-Release)       |
 | Unity 23.2 | Unity 23.2 Prototype Release | 06/30/2023 | TBD       |
 | Unity 23.3 | Unity 23.3 Prototype Release | 09/22/2023 | TBD       |
 
